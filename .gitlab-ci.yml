@@ -36,7 +36,7 @@ markdownlint:
 
 yamllint:
   stage: lint
-  image: registry.gitlab.com/pipeline-components/yamllint:0.35.27@sha256:f7f7b4f8824839e33690a880dbe20944128b0dc9c55522a0b92a29b3a905cecf
+  image: registry.gitlab.com/pipeline-components/yamllint:0.35.31@sha256:644191058411517e83dc0618c734a668dda774e1e4f9bc08e46a8893743910b1
   script:
     - |
       # shellcheck shell=sh
