@@ -113,7 +113,7 @@ jobs:
       image: alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
       env:
         SCAP_SECURITY_GUIDE_VERSION: "0.1.83"
-        MICROSOFT_SARIF_MULTITOOL_VERSION: "5.9.0"
+        MICROSOFT_SARIF_MULTITOOL_VERSION: "5.10.0"
         MITRE_SAF_VERSION: "1.8.0"
         SSG_DIR: "ssg"
     steps:
