@@ -130,7 +130,7 @@ tasks.bootBuildImage {
 		buildpacks = listOf(
 			"docker.io/paketobuildpacks/ca-certificates:3.14.8@sha256:12ed74992647e5fef9af98975f3c45afc148dffa56c84753e28e1ea11756a10e",
 			"docker.io/paketobuildpacks/bellsoft-liberica:11.10.6@sha256:d6b52a91e60a703b6fa4954591a4a6729e1f6b1ec64b15f9f1defbfc8b05be88",
-			"docker.io/paketobuildpacks/syft:2.44.3@sha256:5a3e3109330cfb29b86093c500c5a25fc6d7e807faa03af5e0977d5e49e49551",
+			"docker.io/paketobuildpacks/syft:2.44.4@sha256:409719ab1b40d1bebba334ab40a7aabf2be4ad10c93d3ac20b16fce79193f9ed",
 			"docker.io/paketobuildpacks/executable-jar:6.17.9@sha256:b35d69891c8669bc433ec22f29111dc450aaca4290c900ebfff294544b71bf81",
 			"docker.io/paketobuildpacks/dist-zip:5.14.8@sha256:05392099b2d1db88a750409530053e2d0bcac35f3fd155a0131d4ec89bf2e6c7",
 			"docker.io/paketobuildpacks/spring-boot:5.42.1@sha256:8008647b54c32db9591d5fa28fe2ca7e672d9f729d7bf2489a8d0ed33e53bd24",
