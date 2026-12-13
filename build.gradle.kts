@@ -126,7 +126,7 @@ tasks.bootBuildImage {
 		// if these image references are not kept up to date, any security issues discovered within them will never be fixed.
 		// Use a tiny builder and run image (which produce a distroless-like image) to reduce both image size and attack surface.
 		builder = "docker.io/paketobuildpacks/builder-noble-java-tiny:0.0.236@sha256:e6e8b00e792ffcdefbf87cb205de4ed8b838a5d3f68bcac000b5dd3d0d686cb7"
-		runImage = "docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.170@sha256:789a75ad10e16a2a09e5708e6a8c230070e75edefdd9148718a91b034df2d3af"
+		runImage = "docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.172@sha256:86d23402e47585be55c0411de166942d775cb021f53c0aadd477744e0e4dd20a"
 		buildpacks = listOf(
 			"docker.io/paketobuildpacks/ca-certificates:3.14.8@sha256:12ed74992647e5fef9af98975f3c45afc148dffa56c84753e28e1ea11756a10e",
 			"docker.io/paketobuildpacks/bellsoft-liberica:11.10.6@sha256:d6b52a91e60a703b6fa4954591a4a6729e1f6b1ec64b15f9f1defbfc8b05be88",
