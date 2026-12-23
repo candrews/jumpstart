@@ -129,7 +129,7 @@ tasks.bootBuildImage {
 		runImage = "docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.178@sha256:7e7ce140cc70c99291974eef8ac9b508442c3f8960a1b6a9e6ab9f487af36bab"
 		buildpacks = listOf(
 			"docker.io/paketobuildpacks/ca-certificates:3.14.8@sha256:12ed74992647e5fef9af98975f3c45afc148dffa56c84753e28e1ea11756a10e",
-			"docker.io/paketobuildpacks/bellsoft-liberica:12.3.0@sha256:85505fd81dd91f6fbcec9567e7eea25d55e05c61021c75a26656d966d1de147e",
+			"docker.io/paketobuildpacks/bellsoft-liberica:12.3.1@sha256:f74d27a9c864ea5f94bf145190022df0508ae4ba7c418f58a286e06609d50e00",
 			"docker.io/paketobuildpacks/syft:2.44.5@sha256:be8835614ab3cab0c7ea4f82b29ad9b99365364ded027351c689589e52fea2b2",
 			"docker.io/paketobuildpacks/executable-jar:6.17.9@sha256:b35d69891c8669bc433ec22f29111dc450aaca4290c900ebfff294544b71bf81",
 			"docker.io/paketobuildpacks/dist-zip:5.14.8@sha256:05392099b2d1db88a750409530053e2d0bcac35f3fd155a0131d4ec89bf2e6c7",
