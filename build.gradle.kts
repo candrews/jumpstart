@@ -125,7 +125,7 @@ tasks.bootBuildImage {
 		// make sure to configure Renovate to keep these image references up to date.
 		// if these image references are not kept up to date, any security issues discovered within them will never be fixed.
 		// Use a tiny builder and run image (which produce a distroless-like image) to reduce both image size and attack surface.
-		builder = "docker.io/paketobuildpacks/builder-noble-java-tiny:0.0.249@sha256:7f44acba6fd9eaf078edc232fdd2e414d4cb6f39e5218201639d9cce3f7d6e62"
+		builder = "docker.io/paketobuildpacks/builder-noble-java-tiny:0.0.250@sha256:53225f398a0be9768cc4fc11ccdc4d33352a18ae89a3e29b9c44d6453b18db33"
 		runImage = "docker.io/paketobuildpacks/ubuntu-noble-run-tiny:0.0.182@sha256:d9d81d4b1418ddf99fd15fe0729dea8e976b3aef32814ed17f99347324c19a12"
 		buildpacks = listOf(
 			"docker.io/paketobuildpacks/ca-certificates:3.14.8@sha256:12ed74992647e5fef9af98975f3c45afc148dffa56c84753e28e1ea11756a10e",
