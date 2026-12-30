@@ -133,7 +133,7 @@ tasks.bootBuildImage {
 			"docker.io/paketobuildpacks/syft:2.45.0@sha256:0a9a682c475bc71b226e54c7ddf5daff31b2e2878d3b03f85645b32c812c3f0c",
 			"docker.io/paketobuildpacks/executable-jar:6.17.9@sha256:b35d69891c8669bc433ec22f29111dc450aaca4290c900ebfff294544b71bf81",
 			"docker.io/paketobuildpacks/dist-zip:5.14.8@sha256:05392099b2d1db88a750409530053e2d0bcac35f3fd155a0131d4ec89bf2e6c7",
-			"docker.io/paketobuildpacks/spring-boot:5.42.3@sha256:2bca6608248f527c04133a7d537c55372250ad872b4d18a4247137b3a733fa6e",
+			"docker.io/paketobuildpacks/spring-boot:5.42.4@sha256:6a493cb07655b426021b400ff28270adbba9062ed6c2262930e12f0f9f438484",
 		)
 	}
 }
